@@ -36,6 +36,7 @@ def checked_png(path):
         raise SystemExit(
             f"entry.png is {width}x{height}, expected {WANT_W}x{WANT_H}")
     assert blob[25] == 2, f"entry.png color type is {blob[25]}, not truecolor RGB"
+    assert blob[24] == 8, f"entry.png bit depth is {blob[24]}, not 8 for truecolor RGB"
     trimmed = blob.rstrip(b"\x00")
     if len(trimmed) < 8 or trimmed[-8:-4] != b"IEND":
         raise SystemExit("entry.png: missing IEND chunk")
