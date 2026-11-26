@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Entrypoint for news-image-20261126.
 
-Copies the finished front page (entry.png: 1024x1024, 44 checked
+Copies the finished front page (entry.png: 1024x1024, 50 checked
 stories from Thursday 26 November 2026) into the output folder.
 Standard library only, because the grading sandbox installs nothing.
 The picture itself is produced by render.py from stories.py; running

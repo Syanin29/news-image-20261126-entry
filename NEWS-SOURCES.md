@@ -27,7 +27,10 @@ one of the outlets named; figures are the outlets' own.
 
 5. **Ukraine hits Savasleyka air base; five jets out** — Reuters 25 Nov
    (3 MiG-31 + 2 Su-34 knocked out of operation, Nizhny Novgorod region).
-6. **Russia's own figures: ~500,000 lost in Ukraine war** — BBC World.
+6. **Russia's own figures: 490,334 dead in the Ukraine war** — BBC
+   Russian (BBC World), leaked Rosstat death records analysed by BBC
+   Russian: 490,334 Russian soldiers dead. NOT "~500,000 lost" (that
+   figure was wrong in v1).
 7. **US unveils new tariffs on China and others; Taiwan up to 15%** — BBC
    World 25 Nov; SimpleLife.news 26 Nov (US Section 301 overcapacity
    probe, Taiwan 15%, lowest tier with Japan / South Korea / EU /
@@ -39,8 +42,10 @@ one of the outlets named; figures are the outlets' own.
    ("acquitted of racketeering").
 10. **Israeli judges urge dropping gravest Netanyahu charges** — BBC
     World 26 Nov 03:47.
-11. **Israeli strike kills senior Hamas security chief + family in Gaza**
-    — BBC World 25–26 Nov (Khan Younis / Gaza City; Gen. Naeem Abu Nael).
+11. **Israeli strikes kill Hamas security chief and six others in Gaza**
+    — BBC World 25–26 Nov (Gen. Naeem Abu Nahel died in Gaza City with
+    six others in two separate strikes, incl. two police officers and a
+    12-year-old boy). NOT "and family", NOT Khan Younis (both wrong in v1).
 12. **North Korea expels Swiss diplomat in sanctions row** — BBC World
     26 Nov 03:19.
 13. **Colombia police free 76 hostages after 17-hour supermarket siege**
@@ -48,8 +53,11 @@ one of the outlets named; figures are the outlets' own.
 14. **Cairo tanker fire kills 31** — BBC World ("Thirty-one killed in
     massive fire as fuel tanker crashes on Cairo highway"); The Hindu
     ("at least 30").
-15. **Hong Kong flat-block fire toll 168** — BBC World ("A renovation to
-    upgrade these Hong Kong homes ended in an inferno that killed 168").
+15. **One year on, Hong Kong fire report blames 168 deaths on shoddy
+    renovation** — BBC World ("A renovation to upgrade these Hong Kong
+    homes ended in an inferno that killed 168"). The Wang Fuk Court fire
+    was 26 Nov **2025**; the 26 Nov 2026 story is the one-year report.
+    (v1 misdated it as a 2026 fire; see DATE CHECK.)
 
 ## Culture, sport, science, life
 
@@ -107,16 +115,30 @@ one of the outlets named; figures are the outlets' own.
 
 41. **Fed Beige Book: modest growth, wage gains, price pressure** —
     SimpleLife.news 26 Nov.
-42. **US 30-year mortgage 7.40%, highest since Nov 2023** — The American
-    News 25 Nov.
+42. **US 30-year mortgage eases to 7.11% after October peak of 7.40%**
+    — Freddie Mac (7.40% was the 8 Oct 2026 peak; eased to 7.11% by
+    12 Nov). (v1 used the stale 7.40% as current.)
 43. **Fighting in Congo forces Ebola workers to evacuate** — Breitbart
     wires 25 Nov ("WHO crew rescued after being trapped in maternity
     ward by fierce conflict in Ebola epicenter").
 44. **Venezuela signs $400m service deal with Shell** — Breitbart wires
     25 Nov.
 
-## Markets strip
+## New stories 45–50 (added for v2, all 25–26 Nov 2026)
 
-- Brent $94+ (+6% area, SimpleLife/Reuters); Taiwan -1,926.92 pts to
-  38,195.43 (SimpleLife 26 Nov); Nvidia -5% (Investopedia); US stocks
-  down on AI fears (BBC).
+45. **Two tankers hit mines in the Strait of Hormuz** — Reuters 26 Nov.
+46. **Taiwan shares rebound 900 points intraday** — BigGo 26 Nov.
+47. **TSMC falls 3.6% to NT$2,150** — Yonhap 26 Nov.
+48. **Philadelphia Semiconductor Index plunges 7.88%** — BigGo 26 Nov.
+49. **US crude stocks rise 1.1m barrels to 418.9m** — Reuters / EIA
+    26 Nov.
+50. **OPEC+ to meet 29 Nov on 2027 output; UAE out** — Reuters 26 Nov.
+
+## Markets chart (v2 — "THE DAY IN MARKETS")
+
+- Brent settled **$94.61** Wed 25 Nov, **+3.5% (+$3.21)** vs prior close
+  $91.40; Thu morning $94.71 (Reuters). The v1 "+6% area" was WRONG.
+- Taiwan index **−1,926.92 pts (−4.80%)** to 38,195.43, 25 Nov close,
+  6th-largest drop (SimpleLife / BigGo 26 Nov).
+- Philadelphia Semiconductor Index **−7.88%** (BigGo 26 Nov); Nvidia
+  −5% (Investopedia); US stocks down on AI fears (BBC 26 Nov 00:07).
